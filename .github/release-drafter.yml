@@ -3,6 +3,7 @@ name-template: "v$RESOLVED_VERSION"
 tag-template: "v$RESOLVED_VERSION"
 change-template: "- $TITLE @$AUTHOR ([#$NUMBER]($URL))"
 sort-direction: ascending
+filter-by-range: "<1000.0.0"
 
 categories:
   - title: "🚨 Breaking changes"
